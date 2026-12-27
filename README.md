@@ -90,7 +90,7 @@ No la hemos probado en una cuenta gratis de Claude. Usa lo que Claude dice que v
 
 ## Sigue con estas
 
-- [Tapa tus datos](https://github.com/Comunidad-OPR/tapa-tus-datos), para compartir un archivo sin los datos de tus clientes.
+- [Tapa tus datos](https://github.com/Comunidad-OPR/tapa-tus-datos), para tapar los datos de tus clientes antes de compartir un archivo.
 - [Prueba tu agente](https://github.com/Comunidad-OPR/prueba-tu-agente), antes de pagar un bot.
 - [El plugin Seguridad](https://github.com/Comunidad-OPR/seguridad), con 3 skills y 2 agentes en una sola descarga.
 
