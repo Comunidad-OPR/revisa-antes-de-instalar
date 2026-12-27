@@ -18,7 +18,7 @@ Una skill son instrucciones que la IA va a seguir y programas que va a correr co
 <picture><source media="(max-width: 600px)" srcset="arte/revisa-antes-de-instalar-instala-cel.webp"><img src="arte/revisa-antes-de-instalar-instala.webp" width="100%" alt="Tres pasos: descarga el ZIP, prende Code execution and file creation y súbela en Plugins, Add, Upload plugin."></picture>
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/revisa-antes-de-instalar/releases/latest/download/revisa-antes-de-instalar.zip) y no lo descomprimas.
-2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation**.
+2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
 Descarga el ZIP sin abrirlo, súbelo a un chat y escribe:
