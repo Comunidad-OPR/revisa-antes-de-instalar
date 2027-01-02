@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/revisa-antes-de-instalar-portada-cel.webp"><img src="arte/revisa-antes-de-instalar-portada.webp" width="100%" alt="Revisa antes de instalar, skill gratis de OPR. Una skill de ejemplo que dice resumir correos y trae letras que no se ven y un programa que manda tus correos a otro sitio."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/revisa-antes-de-instalar/releases/latest/download/revisa-antes-de-instalar.zip"><img src="arte/boton-descargar-oro.webp" height="52" alt="Descargar gratis"></a>
-  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usarla en ChatGPT"></a>
+  <a href="#instálala-en-claude"><img src="arte/boton-descargar-oro.webp" height="52" alt="Instalar en Claude"></a>
+  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usar en ChatGPT"></a>
 </p>
 
-<p align="center">Para descargarla no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 **Le subes una skill, un plugin o un ZIP que te bajaste, y te dice en español sencillo qué hace, a qué se conecta y si trae algo raro.**
 
@@ -31,7 +32,7 @@ En GitHub, el ZIP se baja con el botón verde **Code** y luego **Download ZIP**.
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. Sube el ZIP a un chat nuevo junto con el otro ZIP, el que quieres revisar, y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/revisa-antes-de-instalar/releases/latest/download/revisa-antes-de-instalar.zip), súbelo a un chat nuevo junto con el otro ZIP, el que quieres revisar, y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. ¿Puedo instalar este otro ZIP?
