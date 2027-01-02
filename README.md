@@ -21,7 +21,7 @@ Una skill son instrucciones que la IA va a seguir y programas que va a correr co
 2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
-Descarga el ZIP sin abrirlo, súbelo a un chat y escribe:
+Luego descarga la skill que quieres revisar, sin abrirla, súbela a un chat y escribe:
 
 ```
 Usa la skill revisa-antes-de-instalar. ¿Puedo instalar esto?
