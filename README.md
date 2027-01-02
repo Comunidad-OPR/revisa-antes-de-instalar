@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="arte/revisa-antes-de-instalar-portada-cel.webp"><img src="arte/revisa-antes-de-instalar-portada.webp" width="100%" alt="Revisa antes de instalar, skill gratis de OPR. Una skill de ejemplo que dice resumir correos y trae letras que no se ven y un programa que manda tu archivo a otro sitio."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/revisa-antes-de-instalar-portada-cel.webp"><img src="arte/revisa-antes-de-instalar-portada.webp" width="100%" alt="Revisa antes de instalar, skill gratis de OPR. Una skill de ejemplo que dice resumir correos y trae letras que no se ven y un programa que manda tus correos a otro sitio."></picture>
 
 <p align="center">
   <a href="https://github.com/Comunidad-OPR/revisa-antes-de-instalar/releases/latest/download/revisa-antes-de-instalar.zip"><img src="arte/boton-descargar-oro.webp" height="52" alt="Descargar gratis"></a>
